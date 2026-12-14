@@ -39,7 +39,13 @@
     "email": "mb2057@uschool.nova.edu",
     "webhookUrl": ""
   },
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "ann-mxntew80",
+      "level": "alert",
+      "text": "OFF AIR FOR THE SEASON: WE ARE OUT OF THE STUDIO UNTIL 1/4/27, THANKS FOR MAKING '26 SO GREAT!"
+    }
+  ],
   "schedule": [
     {
       "id": "morning-show-tue",
@@ -63,15 +69,7 @@
       "liveMetadataMatch": "TBMS"
     }
   ],
-  "events": [
-    {
-      "id": "eve-muhbgn2z",
-      "title": "Homecoming Game Livestream",
-      "date": "2026-10-09T18:00:00-04:00",
-      "location": "USchool Radio",
-      "description": "Join us for the NSU University School Homecoming Game Livestream, here on THE BITE!"
-    }
-  ],
+  "events": [],
   "polls": [
     {
       "id": "pol-mumoi819",
